@@ -1,0 +1,468 @@
+{
+  "cvEducation": [
+    {
+      "date_range": "September 2016 - September 2020",
+      "degree": "PhD in Business Administration",
+      "details": [
+        "Thesis: Modelling and Control of Production Systems Based on Observed Inter-event Times.",
+        "Analyzed extensive event data from semiconductor wafer fabrication.",
+        "Developed machine learning and statistical methods for production time prediction.",
+        "PhD Academic Excellence Award recipient.",
+        "Supervisor: Prof. Dr. Baris Tan."
+      ],
+      "links": [
+        {
+          "href": "https://arxiv.org/abs/2204.01079",
+          "label": "Full thesis on arXiv"
+        },
+        {
+          "href": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Tan",
+          "label": "Supervisor profile"
+        }
+      ],
+      "institution": "Koc University",
+      "location": "Istanbul, Turkey"
+    },
+    {
+      "date_range": "September 2014 - September 2016",
+      "degree": "MSc in Operations and Information Systems",
+      "details": [
+        "Full scholarship recipient.",
+        "Focused on operations research and data analytics."
+      ],
+      "institution": "Koc University",
+      "location": "Istanbul, Turkey"
+    },
+    {
+      "date_range": "September 2010 - September 2014",
+      "degree": "BSc in Industrial Engineering",
+      "details": [
+        "Ranked among the top 0.1% of students in the national university entrance exam."
+      ],
+      "institution": "Sharif University of Technology",
+      "location": "Tehran, Iran"
+    }
+  ],
+  "cvExperience": [
+    {
+      "date_range": "August 2024 - Present",
+      "location": "Utrecht, Netherlands",
+      "organization": "Rabobank",
+      "points": [
+        "Leading data analytics initiatives for the Value Chain Finance portfolio.",
+        "Developing advanced analytics solutions to improve portfolio performance and decision quality.",
+        "Applying machine learning models to risk assessment and operational prioritization.",
+        "Working across business and technical teams to move analytics into day-to-day use."
+      ],
+      "title": "Data Analytics Lead in Value Chain Finance Portfolio"
+    },
+    {
+      "date_range": "May 2022 - August 2024",
+      "location": "Utrecht, Netherlands",
+      "organization": "Rabobank",
+      "points": [
+        "Worked on EU AI Act interpretation and model governance questions.",
+        "Evaluated machine learning models for ECB-facing reporting processes.",
+        "Addressed methodological questions in the rural portfolio using advanced statistical techniques.",
+        "Adapted EBA guideline logic in Python to streamline regulatory work.",
+        "Built monitoring frameworks for risk-adjusted performance measurement, including RAROC-oriented analysis.",
+        "Designed challenger models in support of IFRS9 processes."
+      ],
+      "title": "Data Scientist"
+    },
+    {
+      "date_range": "September 2020 - April 2022",
+      "location": "Eindhoven, Netherlands",
+      "organization": "Eindhoven University of Technology",
+      "points": [
+        "Researched evolutionary training of deep neural networks.",
+        "Applied reinforcement learning and evolution strategies to inventory management problems.",
+        "Supervised Bachelor's and Master's thesis projects, including a master's student who graduated during the TU/e chapter.",
+        "Published research in optimization and machine learning for decision systems."
+      ],
+      "title": "Postdoctoral Research Associate"
+    },
+    {
+      "date_range": "February 2019 - January 2020",
+      "location": "Stuttgart, Germany",
+      "organization": "Bosch Center for Artificial Intelligence",
+      "points": [
+        "Studied Q-learning and Monte Carlo Tree Search for scheduling problems.",
+        "Developed the reinforced genetic algorithm for optimization problems.",
+        "Analyzed semiconductor manufacturing network data at scale.",
+        "Co-invented the Learn Offline, Search Online methodology for hybrid scheduling."
+      ],
+      "title": "PhD Industrial Sabbatical"
+    }
+  ],
+  "cvHighlights": [
+    {
+      "items": [
+        "PhD Academic Excellence Award, Koc University (2020)",
+        "Exceptional Talent Student distinction in the national exam (2010)",
+        "Top 1% in the National Chemistry Olympiad, Iran (2009)"
+      ],
+      "title": "Awards and Recognition"
+    },
+    {
+      "items": [
+        "Learn Offline, Search Online: a hybrid approach to solving scheduling problems.",
+        "Patent reference: US20210312280A1 / Patent No. 389829.",
+        "NWO 1,000,000 hours computing time grant.",
+        "NWO 500,000 hours computing time grant.",
+        "Productive 4.0 project scholarship (2017)."
+      ],
+      "links": [
+        {
+          "href": "https://patents.justia.com/patent/20210312280",
+          "label": "Patent record"
+        }
+      ],
+      "title": "Patents and Grants"
+    },
+    {
+      "items": [
+        "Full PhD scholarship, Koc University (2016 - 2020).",
+        "Full MSc scholarship, Koc University (2014 - 2016)."
+      ],
+      "title": "Scholarships"
+    }
+  ],
+  "cvLeadership": [
+    {
+      "items": [
+        "Supervised multiple master's thesis projects.",
+        "Supervised bachelor's thesis projects.",
+        "Supervised a master's student through graduation during the TU/e postdoc chapter."
+      ],
+      "title": "Supervision and Mentoring"
+    },
+    {
+      "items": [
+        "Coordinated academia-industry research work across university and industrial settings.",
+        "Managed applied research threads from open technical questions to publishable or usable outputs.",
+        "Work across business, technical, and governance stakeholders to move analytics into practice."
+      ],
+      "title": "Leadership and Coordination"
+    }
+  ],
+  "cvLanguages": [
+    {
+      "language": "Persian",
+      "level": "Native"
+    },
+    {
+      "language": "English",
+      "level": "Fluent"
+    },
+    {
+      "language": "Turkish",
+      "level": "Fluent"
+    },
+    {
+      "language": "Dutch",
+      "level": "Basic"
+    }
+  ],
+  "cvInterests": [
+    "Data science and AI research",
+    "Optimization algorithms",
+    "Financial analytics",
+    "Teaching and mentoring",
+    "Electronic music",
+    "Wandering in nature"
+  ],
+  "cvProfile": {
+    "location": "Rabobank, Utrecht, Netherlands",
+    "name": "Nima Manaf, PhD",
+    "summary": "Applied researcher and analytics leader working across finance, machine learning, and optimization. Experienced in translating technical models into decisions used by teams with operational and regulatory constraints.",
+    "title": "Data Analytics Lead in Value Chain Finance Portfolio"
+  },
+  "cvSkills": [
+    {
+      "items": [
+        "Reinforcement learning",
+        "Deep learning and neural networks",
+        "Graph neural networks",
+        "Supervised and unsupervised learning",
+        "Statistical learning",
+        "Gradient-free learning",
+        "Evolution strategies"
+      ],
+      "title": "Machine Learning and AI"
+    },
+    {
+      "items": [
+        "Combinatorial and stochastic optimization",
+        "Genetic algorithms",
+        "Monte Carlo Tree Search",
+        "Markov decision processes",
+        "Dynamic programming",
+        "Mathematical programming",
+        "Constraint programming"
+      ],
+      "title": "Optimization Methods"
+    },
+    {
+      "items": [
+        "Python, C++, SQL",
+        "PyTorch, scikit-learn, XGBoost, LightGBM",
+        "Pandas, NumPy, SciPy, cuDF",
+        "Matplotlib, Seaborn, Plotly",
+        "Gurobi, CPLEX, OR-Tools",
+        "Ray, MPI, multiprocessing, Git"
+      ],
+      "title": "Programming and Tools"
+    },
+    {
+      "items": [
+        "Supply chain management",
+        "Inventory control",
+        "Production planning and scheduling",
+        "Resource allocation and routing",
+        "Healthcare operations",
+        "Semiconductor manufacturing",
+        "Financial risk analytics"
+      ],
+      "title": "Application Domains"
+    }
+  ],
+  "expertise": [
+    {
+      "summary": "Portfolio monitoring, challenger modeling, regulation-facing analysis, and decision support for value chain finance and credit risk workflows.",
+      "tags": [
+        "Credit risk",
+        "Value chain finance",
+        "Monitoring",
+        "Model governance"
+      ],
+      "title": "Financial Risk and Portfolio Analytics"
+    },
+    {
+      "summary": "Reinforcement learning, evolution strategies, graph-based modeling, and optimization methods for environments with delayed feedback and hard constraints.",
+      "tags": [
+        "Reinforcement learning",
+        "Evolution strategies",
+        "GNNs",
+        "Stochastic optimization"
+      ],
+      "title": "Learning and Optimization"
+    },
+    {
+      "summary": "Production planning, inventory control, scheduling, and data-driven performance analysis for industrial systems that have to work outside the lab.",
+      "tags": [
+        "Manufacturing",
+        "Scheduling",
+        "Inventory",
+        "Operations research"
+      ],
+      "title": "Operational Systems"
+    }
+  ],
+  "homePage": {
+    "contact_heading": "If the problem is real and difficult, I am interested.",
+    "contact_summary": "I am especially drawn to work that combines data, uncertainty, and operational constraints.",
+    "current_city": "Netherlands",
+    "current_heading": "Current Work",
+    "current_kicker": "Now",
+    "current_location": "Netherlands",
+    "current_org": "Rabobank",
+    "current_role": "Data Analytics Lead",
+    "current_summary": "The current chapter sits at the intersection of financial risk, optimization, machine learning, and decision systems used in practice.",
+    "current_team": "Value Chain Finance Portfolio",
+    "description": "Applied machine learning, optimization, and analytics across finance, operations research, and decision systems.",
+    "hero_intro": "My work sits between machine learning, optimization, finance, and operations research. I care about models that survive contact with constraints, teams, and real decisions.",
+    "hero_portrait": "/static/images/rabo-photo.jpg",
+    "hero_portrait_alt": "Portrait of Nima Manaf",
+    "hero_statement": "Building a Future to Believe In",
+    "hq_address": "Croeselaan 18",
+    "hq_city": "3521 CB Utrecht, Netherlands",
+    "hq_label": "Rabobank Headquarters",
+    "hq_photo": "/static/images/rabobank-hq.jpg",
+    "hq_photo_alt": "Rabobank office buildings on Croeselaan in Utrecht",
+    "journey_heading": "",
+    "journey_intro": "",
+    "name": "Nima Manaf, PhD",
+    "role": "Data Analytics Lead",
+    "short_name": "Nima Manaf",
+    "snapshot_summary": "Building analytics for credit risk, portfolio performance, and decision systems that have to work under real constraints.",
+    "tagline": "AI Scientist",
+    "writing_heading": "Selected Writing",
+    "writing_intro": "Research notes, visual experiments, and technical essays."
+  },
+  "lifeTimeline": [
+    {
+      "body": "I was born in Qaradag, a region of Iranian Azerbaijan held on every side by mountains.",
+      "context": "QaraDag",
+      "image": "/static/images/qaradag-babak-castle.jpg",
+      "image_alt": "Babak Castle on its mountaintop in the Qaradag mountains",
+      "image_credit": "Image: Wikimedia Commons",
+      "image_label": "Babak Castle, Qaradag",
+      "details": [
+        "Look left and there are mountains. Look right, ahead or behind, and there are more, some bigger than the others. Each ridge promises zirve, the summit, until another rises beyond it.",
+        "The mountains test everyone. Few pass. Those who do learn the taste of freedom, and never forget it.",
+        "Babak. Sattar Xan. Names that still echo through Qaradag.",
+        "Dağlar hər canı sınar. Azadlığın dadını o sınaqdan keçənlər bilər."
+      ],
+      "period": "Beginning",
+      "place": "East Azerbaijan, Iran",
+      "place_short": "Qaradag",
+      "scene": "qaradag",
+      "summary": "Qaradag gives its children the quiet resolve of mountains."
+    },
+    {
+      "body": "Tehran meant a full-scholarship BSc in Industrial Engineering at Sharif University of Technology, often described as Iran's MIT.",
+      "context": "BSc at Sharif University of Technology",
+      "details": [
+        "BSc in Industrial Engineering, 2010 - 2014, on full scholarship.",
+        "Exceptional Talent Student distinction: top 0.1% in the National University Entrance Exam.",
+        "Industrial engineering gave me the language of systems, constraints, queues, and trade-offs."
+      ],
+      "period": "2010 - 2014",
+      "place": "Iran",
+      "place_short": "Tehran",
+      "scene": "tehran",
+      "summary": "Full-scholarship BSc at Sharif, exceptional talent distinction, and the first formal step into systems thinking."
+    },
+    {
+      "body": "Istanbul became the long academic chapter: a full-scholarship MSc and then a full-scholarship PhD at Koc University.",
+      "context": "Koc University, MSc to PhD",
+      "image": "/static/images/koc-university-campus.jpg",
+      "image_alt": "Koc University Rumelifeneri campus overlooking the Black Sea",
+      "image_credit": "Image: apply.ku.edu.tr",
+      "image_label": "Koc University, Rumelifeneri Campus",
+      "details": [
+        "MSc in Operations and Information Systems, 2014 - 2016, on full scholarship.",
+        "The master's work turned into a full-scholarship doctoral route through operations research, production systems, and data-driven modeling.",
+        "This is where I started treating uncertainty as something to model carefully, not smooth away."
+      ],
+      "period": "2014 - 2019",
+      "place": "Turkey",
+      "place_short": "Istanbul",
+      "scene": "istanbul",
+      "summary": "Full-scholarship MSc and PhD years that turned operations research into a doctoral path."
+    },
+    {
+      "body": "A year at Bosch AI working on scheduling, reinforcement learning, search, and industrial data.",
+      "context": "Bosch Center for Artificial Intelligence",
+      "image": "/static/images/bosch-renningen.jpg",
+      "image_alt": "Bosch research campus building in Renningen",
+      "image_credit": "Image: Wikimedia Commons",
+      "image_label": "Bosch Renningen Campus",
+      "details": [
+        "Bosch put the research inside industrial constraints: scheduling, search, reinforcement learning, and semiconductor data.",
+        "It made the work more concrete, because the algorithms had to meet factory-scale messiness."
+      ],
+      "period": "2019 - 2020",
+      "place": "Germany",
+      "place_short": "Stuttgart",
+      "scene": "stuttgart",
+      "summary": "One year inside industrial AI."
+    },
+    {
+      "body": "I returned to Istanbul to write and defend the dissertation: Modelling and Control of Production Systems Based on Observed Inter-event Times: An Analytical and Empirical Investigation.",
+      "context": "Final PhD stretch",
+      "image": "/static/images/koc-university-campus.jpg",
+      "image_alt": "Koc University Rumelifeneri campus overlooking the Black Sea",
+      "image_credit": "Image: apply.ku.edu.tr",
+      "image_label": "Koc University, Rumelifeneri Campus",
+      "details": [
+        "The return to Istanbul was about closing the loop: writing, defending, and turning years of work into a finished thesis.",
+        "The dissertation studied how observed inter-event times can be used to model and control production systems.",
+        "PhD Academic Excellence Award recipient."
+      ],
+      "links": [
+        {
+          "href": "https://arxiv.org/abs/2204.01079",
+          "label": "Dissertation on arXiv"
+        }
+      ],
+      "period": "2020",
+      "place": "Turkey",
+      "place_short": "Istanbul",
+      "scene": "istanbul-return",
+      "summary": "Dissertation defended, PhD Academic Excellence Award, and the research bridge into applied decision systems."
+    },
+    {
+      "body": "The postdoc years were a proud way to give back to academia: helping bachelor's and master's students graduate, building lasting friendships and a wider research network, and joining Ivo Adan's group, a funny coincidence because his name appeared first in the references of my PhD thesis.",
+      "context": "Postdoc at TU/e",
+      "image": "/static/images/tue-atlas-building.jpg",
+      "image_alt": "Atlas Building at Eindhoven University of Technology",
+      "image_credit": "Image: Honeywell",
+      "image_label": "TU/e Atlas Building",
+      "details": [
+        "Helping bachelor's and master's students graduate became one of the parts I am proudest of.",
+        "Eindhoven also built a wider academic network and friendships that stayed beyond the projects.",
+        "The coincidence still makes me smile: I joined Ivo Adan's group after seeing his name first in my PhD thesis references."
+      ],
+      "period": "2020 - 2022",
+      "place": "Netherlands",
+      "place_short": "Eindhoven",
+      "scene": "eindhoven",
+      "summary": "A proud giving-back chapter: student graduations, friendships, and the Ivo Adan coincidence."
+    },
+    {
+      "body": "The current chapter is Rabobank, value chain finance, and research habits translated into production decisions.",
+      "context": "Rabobank",
+      "details": [
+        "The work now sits closer to decisions: portfolio monitoring, credit risk, model governance, and analytics that teams actually use.",
+        "The academic habits are still there, but the output has to survive operational, regulatory, and business constraints."
+      ],
+      "period": "2022 - Present",
+      "place": "Netherlands",
+      "place_short": "Utrecht",
+      "scene": "utrecht",
+      "summary": "Research moved into finance, risk, and portfolio analytics."
+    }
+  ],
+  "selectedWork": [
+    {
+      "href": "#journey",
+      "meta": "Current work",
+      "summary": "Leading analytics initiatives at Rabobank with a focus on portfolio performance, risk, and decision quality.",
+      "title": "Value Chain Finance Analytics"
+    },
+    {
+      "href": "/posts/learning-to-control-inventory-management-systems",
+      "meta": "Research thread",
+      "summary": "One gradient-free recipe — CMA-ES over small, interpretable policies — learns competitive policies across ten classical inventory-control problems.",
+      "title": "Learning to Control Inventory Management Systems"
+    },
+    {
+      "href": "/posts/phd_thesis",
+      "meta": "PhD work",
+      "summary": "Doctoral work on modeling production systems from observed inter-event times and using those models for better control.",
+      "title": "Production Systems from Event Data"
+    }
+  ],
+  "socialLinks": [
+    {
+      "external": false,
+      "href": "mailto:nima.manaf8@gmail.com",
+      "label": "Email",
+      "note": "nima.manaf8@gmail.com",
+      "symbol": "@"
+    },
+    {
+      "external": true,
+      "href": "https://www.linkedin.com/in/nima-manaf-phd-02174b74/",
+      "label": "LinkedIn",
+      "note": "Professional profile",
+      "symbol": "in"
+    },
+    {
+      "external": true,
+      "href": "https://github.com/nimaman",
+      "label": "GitHub",
+      "note": "Code and experiments",
+      "symbol": "</>"
+    },
+    {
+      "external": true,
+      "href": "https://scholar.google.com/citations?user=oE_9bDkAAAAJ&hl=en",
+      "label": "Scholar",
+      "note": "Publications and citations",
+      "symbol": "\u2726"
+    }
+  ]
+}
